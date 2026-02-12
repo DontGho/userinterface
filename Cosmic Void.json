@@ -1,0 +1,12 @@
+{
+  "ColorPicker": {
+    "PrimaryTextColor": {"color": [230, 230, 250]},
+    "SecondaryTextColor": {"color": [150, 150, 180]},
+    "PrimaryBackgroundColor": {"color": [10, 5, 20]},
+    "SecondaryBackgroundColor": {"color": [20, 15, 30]},
+    "TabBackgroundColor": {"color": [30, 25, 40]},
+    "PrimaryColor": {"color": [100, 50, 255]},
+    "TertiaryBackgroundColor": {"color": [25, 20, 35]},
+    "ScrollingBarImageColor": {"color": [80, 60, 140]}
+  }
+}
